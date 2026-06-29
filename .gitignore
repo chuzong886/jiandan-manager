@@ -35,6 +35,7 @@ temp/
 # ===== IDE & 编辑器 =====
 .vscode/
 .idea/
+.trae/
 *.sublime-project
 *.sublime-workspace
 *.swp
