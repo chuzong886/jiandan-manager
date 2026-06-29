@@ -1,0 +1,67 @@
+# ===== 环境配置 =====
+# 安装后生成的配置文件（含数据库密码等敏感信息）
+config.php
+install.lock
+
+# 环境变量文件
+.env
+.env.*
+!.env.example
+
+# ===== 上传目录 =====
+# 忽略上传目录中所有文件，但保留 .gitkeep 和 .htaccess
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+
+# ===== 日志文件 =====
+*.log
+logs/
+!logs/.gitkeep
+
+# ===== 缓存 & 临时文件 =====
+cache/
+tmp/
+temp/
+*.cache
+
+# ===== 备份文件 =====
+*.bak
+*.backup
+*.sql.gz
+*.sql.bak
+*.tar.gz
+
+# ===== IDE & 编辑器 =====
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ===== 操作系统 =====
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== 依赖 & 构建 =====
+node_modules/
+vendor/
+dist/
+build/
+
+# ===== 包管理器 =====
+package-lock.json
+yarn.lock
+composer.lock
+
+# ===== 测试 & 覆盖率 =====
+coverage/
+.phpunit.result.cache
